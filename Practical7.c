@@ -1,7 +1,9 @@
+//Implement a program to perform arithmetic, 
+//relational, logical, assignment, 
+//increment/decrement, and bitwise 
+//operations. Display results clearly. 
 #include <stdio.h>
-
-int main()
-{
+int main(){
     int a = 10, b = 3;
 
     printf("Arithmetic: sum=%d, sub=%d, mul=%d, div=%d, mod=%d\n", a+b, a-b, a*b, a/b, a%b);

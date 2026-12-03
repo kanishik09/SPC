@@ -1,7 +1,9 @@
+//Declare variables of different types (int, float, 
+//char) and constants. Assign values and print 
+//them. Experiment with naming conventions 
+//and scope. 
 #include <stdio.h>
-
-int g = 50; // global variable
-
+int g = 50; 
 int main()
 {
     int studentAge = 18;
@@ -13,7 +15,7 @@ int main()
     printf("Global variable g = %d\n", g);
 
     {
-        int temp = 25; // block scope
+        int temp = 25;
         printf("Inside block temp = %d\n", temp);
     }
     return 0;
